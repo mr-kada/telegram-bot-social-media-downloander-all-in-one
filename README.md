@@ -18,6 +18,7 @@ The bot supports downloading videos and media from **Facebook, YouTube, TikTok, 
 - 🤖 **Full Telegram Integration** — Send a link and get your media back, right in the chat.
 - ⚡ **Fast & Simple** — A smooth, straightforward download flow for a great user experience.
 
+<!--
 ## 📸 Screenshots
 
 <p align="center">
@@ -59,3 +60,5 @@ The bot supports downloading videos and media from **Facebook, YouTube, TikTok, 
 <p align="center">
   <img src="screenshots/img_19.jpg" width="30%" />
 </p>
+
+-->
